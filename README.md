@@ -369,6 +369,29 @@ Recognized for presenting an innovative accessibility solution focused on reduci
 ---
 
 
+## Leadership & Campus Engagement
+
+<table>
+<tr>
+<td align="center" width="110">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios/100/FFFFFF/conference-call.png"/>
+<img src="https://img.icons8.com/ios/100/24292F/conference-call.png" width="60" alt="Leadership"/>
+</picture>
+</td>
+<td>
+<h3>Internshala</h3>
+<strong>Internshala Student Partner | Campus Ambassador</strong>
+<br/><br/>
+Selected for Internshala's flagship campus ambassador programme, reflecting leadership, communication, networking and student engagement capabilities. Committed to empowering fellow students through career awareness, skill development and professional opportunities.
+<br/><br/>
+<sub>LEADERSHIP &nbsp; / &nbsp; STUDENT EMPOWERMENT &nbsp; / &nbsp; COMMUNITY ENGAGEMENT</sub>
+</td>
+</tr>
+</table>
+
+---
+
 ## Professional Certifications
 
 <div align="center">
